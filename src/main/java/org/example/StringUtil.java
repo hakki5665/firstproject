@@ -26,3 +26,4 @@ public class StringUtil {
     }
 
 }
+// Version 1.0
